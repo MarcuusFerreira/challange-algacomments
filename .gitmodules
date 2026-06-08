@@ -1,0 +1,6 @@
+[submodule "ms/alga-comment-service"]
+	path = ms/alga-comment-service
+	url = https://github.com/MarcuusFerreira/alga-comment-service
+[submodule "ms/alga-moderation-service"]
+	path = ms/alga-moderation-service
+	url = https://github.com/MarcuusFerreira/alga-moderation-service
